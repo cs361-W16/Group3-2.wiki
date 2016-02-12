@@ -3,8 +3,9 @@
 
 **Conversation:** 
 
--The user should have the chance to choose which deck they want to play with at the beginning of the game. 
--The US deck option should have the deck as currently exists 
+* The user should have the chance to choose which deck they want to play with at the beginning of the game. 
+* The US deck option should have the deck as currently exists 
+
 -The Spanish deck option should support a standard Spanish Deck 
 
     The deck consists of 40 cards, divided into 4 suits: Coins, Cups, Swords and Clubs. 
