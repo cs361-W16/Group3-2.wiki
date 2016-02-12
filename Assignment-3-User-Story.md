@@ -1,7 +1,9 @@
 **Card:** As a User, I want to be able to choose which deck to play with, so that I feel the game is worth paying for. 
 
+
 **Conversation:** 
-The user should have the chance to choose which deck they want to play with at the beginning of the game. 
+
+-The user should have the chance to choose which deck they want to play with at the beginning of the game. 
 
 -The US deck option should have the deck as currently exists 
 
